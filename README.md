@@ -1,3 +1,21 @@
+## gist · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#gist-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/gist/) · [Publisher resource](https://github.com/semanticarts/gist)
+
+Trace an agreement between organizations to obligations that remain open after signing.
+
+```mermaid
+flowchart LR
+    A["Organization"] -->|"makes"| B["Agreement"]
+    B -->|"specifies"| C["Obligation"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [semanticarts/gist](https://github.com/semanticarts/gist) at [`5ec06a1a0b`](https://github.com/semanticarts/gist/commit/5ec06a1a0b6db59055ce1c8c1a09100d4ff26ce9). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 ![gist logo](./gist-logo.png)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
