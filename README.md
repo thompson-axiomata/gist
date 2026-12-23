@@ -1,6 +1,8 @@
 ## gist · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#gist-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/gist/) · [Publisher resource](https://github.com/semanticarts/gist)
+[Explore gistCore in WebVOWL](https://webvowl.thompsonaxiomata.com/#gist-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#gist-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/gist/) · [Publisher resource](https://github.com/semanticarts/gist)
+
+14.1.0 · 2026-04-17 · Semantic Arts. Complete gistCore Turtle file from the stable distribution. [Publisher source](https://github.com/semanticarts/gist/releases/download/v14.1.0/gist14.1.0_webDownload.zip)
 
 Trace an agreement between organizations to obligations that remain open after signing.
 
