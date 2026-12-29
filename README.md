@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [semanticarts/gist](https://github.com/semanticarts/gist) at [`5ec06a1a0b`](https://github.com/semanticarts/gist/commit/5ec06a1a0b6db59055ce1c8c1a09100d4ff26ce9). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [semanticarts/gist](https://github.com/semanticarts/gist) at [`5ec06a1a0b`](https://github.com/semanticarts/gist/commit/5ec06a1a0b6db59055ce1c8c1a09100d4ff26ce9). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
