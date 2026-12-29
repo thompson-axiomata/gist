@@ -3,7 +3,7 @@
 
 ![Architecture map](ontology-map.svg)
 
-Arrows come from the ontology's own axioms, so the map shows what the files say. Source: gist 14.1.0, Semantic Arts.
+Arrows come from the ontology's own axioms, so the map shows what the files say. Source: gist 14.1.0, Semantic Arts. Counts include terms imported from other ontologies.
 
 ## Load it
 

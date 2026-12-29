@@ -8,6 +8,16 @@
 
 **[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/gist/"><img src="https://raw.githubusercontent.com/thompson-axiomata/gist/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of gist, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/gist/) · 92 classes, 119 properties |
+| **Persistent IRI** | <https://w3id.org/semanticarts/ontology/gistCore> ([W3ID](https://w3id.org/)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/gist> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/gist/> |
+| **License** | [CC BY 4.0](https://github.com/semanticarts/gist) |
+
 Trace an agreement between organizations to obligations that remain open after signing.
 
 ```mermaid
@@ -18,7 +28,9 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This Thompson Axiomata fork follows [semanticarts/gist](https://github.com/semanticarts/gist) at [`5ec06a1a0b`](https://github.com/semanticarts/gist/commit/5ec06a1a0b6db59055ce1c8c1a09100d4ff26ce9). The diagram and links are independent additions by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Explore the Atlas](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [semanticarts/gist](https://github.com/semanticarts/gist) at [`5ec06a1a0b`](https://github.com/semanticarts/gist/commit/5ec06a1a0b6db59055ce1c8c1a09100d4ff26ce9). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/gist/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=gist">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=gist">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=gist">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=gist">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=gist">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=gist">Book a call</a></p>
 
 ---
 
