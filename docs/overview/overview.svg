@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1091" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">gist architecture</title>
+<desc id="d">Intentions and agreements: Commitment, Agreement, Specification, Other intentions; Actors and things: Organization, Physical item, Geographic location, Intellectual property; Activity and content: Event, Content, Template; Structure: Category, Composite, Component, Magnitude</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">gist</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">A small upper ontology for business</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">92 classes · 115 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Intentions and</text>
+<text x="46.0" y="233.0" font-size="18" fill="#0c2946" font-weight="700">agreements</text>
+<text x="46.0" y="256.0" font-size="13" fill="#4c5d69" font-weight="400">What people commit to</text>
+<rect x="24" y="384.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="384.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="418.0" font-size="18" fill="#23617a" font-weight="700">Actors and things</text>
+<text x="46.0" y="441.0" font-size="13" fill="#4c5d69" font-weight="400">Who and what is involved</text>
+<rect x="24" y="617.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="617.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="651.0" font-size="18" fill="#008881" font-weight="700">Activity and content</text>
+<text x="46.0" y="674.0" font-size="13" fill="#4c5d69" font-weight="400">What happens and what is</text>
+<text x="46.0" y="692.0" font-size="13" fill="#4c5d69" font-weight="400">recorded</text>
+<rect x="24" y="825.0" width="1710.0" height="152.0" rx="16" fill="#f8efe5"/><rect x="24" y="825.0" width="6" height="152.0" rx="3" fill="#9a5a1e"/>
+<text x="46.0" y="859.0" font-size="18" fill="#9a5a1e" font-weight="700">Structure</text>
+<text x="46.0" y="882.0" font-size="13" fill="#4c5d69" font-weight="400">How things are grouped and</text>
+<text x="46.0" y="900.0" font-size="13" fill="#4c5d69" font-weight="400">measured</text>
+<path d="M443.0 308.0L443.0 363.0Q443.0 372.0 452.0 372.0L790.0 372.0Q799.0 372.0 799.0 381.0L799.0 404.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 308.0L443.0 363.0Q443.0 372.0 452.0 372.0L790.0 372.0Q799.0 372.0 799.0 381.0L799.0 404.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M809.0 308.0L809.0 331.0Q809.0 340.0 818.0 340.0L826.0 340.0Q835.0 340.0 835.0 349.0L835.0 404.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M809.0 308.0L809.0 331.0Q809.0 340.0 818.0 340.0L826.0 340.0Q835.0 340.0 835.0 349.0L835.0 404.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 308.0L1175.0 331.0Q1175.0 340.0 1166.0 340.0L1001.0 340.0Q992.0 340.0 992.0 349.0L992.0 537.2Q992.0 546.2 1001.0 546.2L1166.0 546.2Q1175.0 546.2 1175.0 555.2L1175.0 772.0Q1175.0 781.0 1184.0 781.0L1192.0 781.0Q1201.0 781.0 1201.0 790.0L1201.0 845.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 308.0L1175.0 331.0Q1175.0 340.0 1166.0 340.0L1001.0 340.0Q992.0 340.0 992.0 349.0L992.0 537.2Q992.0 546.2 1001.0 546.2L1166.0 546.2Q1175.0 546.2 1175.0 555.2L1175.0 772.0Q1175.0 781.0 1184.0 781.0L1192.0 781.0Q1201.0 781.0 1201.0 790.0L1201.0 845.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1000.0 637.0L1000.0 585.5Q1000.0 576.5 991.0 576.5L800.0 576.5Q791.0 576.5 791.0 567.5L791.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1000.0 637.0L1000.0 585.5Q1000.0 576.5 991.0 576.5L800.0 576.5Q791.0 576.5 791.0 567.5L791.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 516.0L1175.0 597.8Q1175.0 606.8 1166.0 606.8L836.0 606.8Q827.0 606.8 827.0 597.8L827.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 516.0L1175.0 597.8Q1175.0 606.8 1166.0 606.8L836.0 606.8Q827.0 606.8 827.0 597.8L827.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M451.0 845.0L451.0 790.0Q451.0 781.0 460.0 781.0L808.0 781.0Q817.0 781.0 817.0 790.0L817.0 845.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M451.0 845.0L451.0 790.0Q451.0 781.0 460.0 781.0L808.0 781.0Q817.0 781.0 817.0 790.0L817.0 845.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M992.0 749.0L992.0 804.0Q992.0 813.0 1001.0 813.0L1156.0 813.0Q1165.0 813.0 1165.0 822.0L1165.0 845.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M992.0 749.0L992.0 804.0Q992.0 813.0 1001.0 813.0L1156.0 813.0Q1165.0 813.0 1165.0 822.0L1165.0 845.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="585.4" y="361.0" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="621.0" y="376.5" font-size="13" fill="#8a4315" text-anchor="middle">hasGiver</text>
+<rect x="786.4" y="329.0" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="822.0" y="344.5" font-size="13" fill="#8a4315" text-anchor="middle">hasParty</text>
+<rect x="1054.8" y="329.0" width="57.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1083.5" y="344.5" font-size="13" fill="#8a4315" text-anchor="middle">allows</text>
+<rect x="849.5" y="565.5" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="895.5" y="581.0" font-size="13" fill="#8a4315" text-anchor="middle">goesToAgent</text>
+<rect x="951.6" y="595.8" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1001.0" y="611.2" font-size="13" fill="#8a4315" text-anchor="middle">isGovernedBy</text>
+<rect x="591.5" y="770.0" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="634.0" y="785.5" font-size="13" fill="#8a4315" text-anchor="middle">isMemberOf</text>
+<rect x="1029.1" y="802.0" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1078.5" y="817.5" font-size="13" fill="#8a4315" text-anchor="middle">isRenderedOn</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Commitment</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >Contingent Obligation</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Agreement</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >Contract</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >Account</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Specification</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">7</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >Catalog Item</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >Contract Term</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >Event Specification</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Other intentions</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >Permission</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >Restriction</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >Function</text>
+<rect x="691.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Organization</text>
+<text x="915.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="703.0" y="458.0" font-size="13.5" fill="#19242d" >Government Organization</text>
+<text x="703.0" y="479.0" font-size="13.5" fill="#19242d" >Intergovernmental Organization</text>
+<rect x="325.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Physical item</text>
+<text x="549.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="337.0" y="458.0" font-size="13.5" fill="#19242d" >Living Thing</text>
+<text x="337.0" y="479.0" font-size="13.5" fill="#19242d" >Equipment</text>
+<rect x="1057.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Geographic location</text>
+<text x="1281.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">6</text>
+<text x="1069.0" y="458.0" font-size="13.5" fill="#19242d" >Geographic Point</text>
+<text x="1069.0" y="479.0" font-size="13.5" fill="#19242d" >Geographic Region</text>
+<text x="1069.0" y="500.0" font-size="13.5" fill="#19242d" >Geographic Volume</text>
+<rect x="1423.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Intellectual property</text>
+<text x="1647.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1435.0" y="458.0" font-size="13.5" fill="#19242d" >Knowledge Concept</text>
+<rect x="508.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M508.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="520.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Event</text>
+<text x="732.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">11</text>
+<text x="520.0" y="691.0" font-size="13.5" fill="#19242d" >Historical Event</text>
+<text x="520.0" y="712.0" font-size="13.5" fill="#19242d" >Task</text>
+<text x="520.0" y="733.0" font-size="13.5" fill="#19242d" >Scheduled Event</text>
+<rect x="874.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M874.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="886.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Content</text>
+<text x="1098.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">10</text>
+<text x="886.0" y="691.0" font-size="13.5" fill="#19242d" >ID</text>
+<text x="886.0" y="712.0" font-size="13.5" fill="#19242d" >Content Expression</text>
+<text x="886.0" y="733.0" font-size="13.5" fill="#19242d" >Address</text>
+<rect x="1240.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1240.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1252.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Template</text>
+<text x="1464.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1252.0" y="691.0" font-size="13.5" fill="#19242d" >Task Template</text>
+<rect x="1057.0" y="845.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1057.0 855.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1069.0" y="868.0" font-size="15" fill="#fff" font-weight="700">Category</text>
+<text x="1281.0" y="868.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14</text>
+<text x="1069.0" y="899.0" font-size="13.5" fill="#19242d" >Behavior</text>
+<text x="1069.0" y="920.0" font-size="13.5" fill="#19242d" >Media Type</text>
+<text x="1069.0" y="941.0" font-size="13.5" fill="#19242d" >Tag</text>
+<rect x="691.0" y="845.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M691.0 855.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="703.0" y="868.0" font-size="15" fill="#fff" font-weight="700">Composite</text>
+<text x="915.0" y="868.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
+<text x="703.0" y="899.0" font-size="13.5" fill="#19242d" >Network</text>
+<text x="703.0" y="920.0" font-size="13.5" fill="#19242d" >Collection</text>
+<text x="703.0" y="941.0" font-size="13.5" fill="#19242d" >System</text>
+<rect x="325.0" y="845.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M325.0 855.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="337.0" y="868.0" font-size="15" fill="#fff" font-weight="700">Component</text>
+<text x="549.0" y="868.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="337.0" y="899.0" font-size="13.5" fill="#19242d" >Network Node</text>
+<text x="337.0" y="920.0" font-size="13.5" fill="#19242d" >Network Link</text>
+<text x="337.0" y="941.0" font-size="13.5" fill="#19242d" >Ordered Member</text>
+<rect x="1423.0" y="845.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1423.0 855.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1435.0" y="868.0" font-size="15" fill="#fff" font-weight="700">Magnitude</text>
+<text x="1647.0" y="868.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1435.0" y="899.0" font-size="13.5" fill="#19242d" >Reference Value</text>
+<text x="46.0" y="1015.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1011.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="210.0" y="1015.0" font-size="13" fill="#4c5d69" >core relationships</text>
+<text x="340.0" y="1015.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1035.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1063.0" font-size="13" fill="#4c5d69" >Source: gist 14.1.0, Semantic Arts</text>
+</svg>

@@ -15,6 +15,8 @@ gist is an [OWL 2 DL](https://www.w3.org/TR/owl2-overview/) ontology. Our reposi
 
 For a visual overview of gist's coverage, see [The Periodic Table of gist](https://www.semanticarts.com/gist/).
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## gist Community
 
 We maintain an active gist community forum where developers and users of gist come together to discuss the gist model, implementation best practices, and the evolution of gist. Meetings occur virtually on the third Tuesday of January, March, May, July, September, and November. Please send email to [community@semanticarts.com](mailto:community@semanticarts.com) if you would like to become involved.
