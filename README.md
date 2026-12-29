@@ -1,8 +1,12 @@
-## gist · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> gist · Independent study guide
 
 [Explore gistCore in WebVOWL](https://webvowl.thompsonaxiomata.com/#gist-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#gist-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/gist/) · [Publisher resource](https://github.com/semanticarts/gist)
 
 14.1.0 · 2026-04-17 · Semantic Arts. Complete gistCore Turtle file from the stable distribution. [Publisher source](https://github.com/semanticarts/gist/releases/download/v14.1.0/gist14.1.0_webDownload.zip)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="gist architecture: intentions and agreements, actors and things, activity and content, structure"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/gist/"><img src="https://raw.githubusercontent.com/thompson-axiomata/gist/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of gist, vocabulary"></a></p>
 
