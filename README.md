@@ -1,8 +1,12 @@
-## gist · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> gist · Independent study guide
 
 [Explore gistCore in WebVOWL](https://webvowl.thompsonaxiomata.com/#gist-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#gist-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/gist/) · [Publisher resource](https://github.com/semanticarts/gist)
 
 14.1.0 · 2026-04-17 · Semantic Arts. Complete gistCore Turtle file from the stable distribution. [Publisher source](https://github.com/semanticarts/gist/releases/download/v14.1.0/gist14.1.0_webDownload.zip)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="gist architecture: intentions and agreements, actors and things, activity and content, structure"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 Trace an agreement between organizations to obligations that remain open after signing.
 
@@ -14,7 +18,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This Thompson Axiomata fork follows [semanticarts/gist](https://github.com/semanticarts/gist) at [`5ec06a1a0b`](https://github.com/semanticarts/gist/commit/5ec06a1a0b6db59055ce1c8c1a09100d4ff26ce9). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [semanticarts/gist](https://github.com/semanticarts/gist) at [`5ec06a1a0b`](https://github.com/semanticarts/gist/commit/5ec06a1a0b6db59055ce1c8c1a09100d4ff26ce9). The diagram and links are independent additions by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Explore the Atlas](https://thompsonaxiomata.com/atlas/).
 
 ---
 
